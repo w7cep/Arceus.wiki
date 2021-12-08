@@ -1,1 +1,1 @@
-Welcome to the Arceus wiki!
+# Welcome to the Arceus wiki!
